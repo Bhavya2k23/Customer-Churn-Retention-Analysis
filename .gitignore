@@ -1,0 +1,42 @@
+# Raw datasets - never upload original data
+data/raw/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Large generated files
+*.parquet
+*.pkl
+*.pickle
+
+# Temporary Power BI files
+*.tmp
+
+# Raw datasets
+data/raw/
+
+# Processed datasets (large generated files)
+data/processed/
+
+# Large files
+*.parquet
+*.pkl
+*.pickle
+*.csv
